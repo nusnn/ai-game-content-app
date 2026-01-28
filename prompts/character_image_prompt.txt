@@ -1,0 +1,12 @@
+A {{camera}} illustration of a fantasy game character named {{character_name}},
+a {{character_role}} with {{visual_traits}}.
+
+Art style: {{art_style}}.
+Mood and expression: {{mood}}.
+Background: {{background}}.
+
+Lighting: soft cinematic lighting, balanced contrast.
+Quality: {{quality}}, sharp focus, clean lines, professional game art.
+
+--negative prompt--
+blurry, low quality, extra limbs, deformed face, text, watermark, logo
