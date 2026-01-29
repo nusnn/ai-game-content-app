@@ -7,12 +7,15 @@ from app.schemas import (
 from app.generate_character import generate_character
 from app.generate_character_image_prompt import generate_image_prompt
 from app.generate_image import generate_image
+from fastapi.staticfiles import StaticFiles
 
 app = FastAPI(
     title="AI Game Content Generator",
     description="Generate game characters and image prompts using AI",
     version="1.0.0"
 )
+
+app.mount("/images", StaticFiles(directory="images"), name="images")
 
 @app.post("/generate-character", response_model=CharacterResponse)
 def create_character(request: CharacterRequest):
